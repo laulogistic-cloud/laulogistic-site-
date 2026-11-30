@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20fill='%230C1428'/%3E%3Crect%20x='24'%20y='24'%20width='16'%20height='16'%20fill='%23C8A84B'%20transform='rotate(45%2032%2032)'/%3E%3C/svg%3E">
 <meta name="description" content="Sonorisation mariage et cérémonie en Île-de-France (93, 94, 77) : son clair sans larsen, micros, installation et présence le jour J. Devis après visite.">
-<meta name="keywords" content="sonorisation mariage Île-de-France, sonorisation cérémonie religieuse, sonorisation église mariage, sonorisation gala association, sonorisation événement entreprise, technicien son mariage, prestataire sonorisation Val-de-Marne, sonorisation Fontenay-sous-Bois, régie son et lumière, dépannage sonorisation urgence">
-<meta name="author" content="Laurent Moïse – Laulogistic">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.laulogistic.com/">
 <meta property="og:title" content="Sonorisation mariage et cérémonie en Île-de-France — Laulogistic">
@@ -66,6 +64,7 @@
   "url": "https://www.laulogistic.com/",
   "image": "https://www.laulogistic.com/og-image.png",
   "email": "contact@laulogistic.com",
+  "sameAs": ["https://www.instagram.com/laulogistic"],
   "founder": { "@type": "Person", "name": "Laurent Moïse" },
   "address": {
     "@type": "PostalAddress",
@@ -492,15 +491,22 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .bot-head { padding: 14px 18px; border-bottom: 1px solid var(--line); background: rgba(200,168,75,.05); display: flex; align-items: center; gap: 10px; }
 .bot-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 .bot-title { font-size: 12.5px; letter-spacing: .02em; color: var(--gold-warm); }
-.bot-log { padding: 18px; max-height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
-.bot-msg { max-width: 86%; padding: 11px 14px; font-size: 13.5px; line-height: 1.65; border-radius: 2px; }
-.bot-msg.bot { background: var(--navy-light); border: 1px solid rgba(255,255,255,.08); color: var(--text); align-self: flex-start; }
-.bot-msg.user { background: rgba(200,168,75,.14); border: 1px solid rgba(200,168,75,.3); color: var(--white); align-self: flex-end; }
-.bot-msg.bot b { color: var(--gold-warm); }
-.bot-msg.bot a { color: var(--gold-warm); }
-.bot-actions { padding: 14px 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; max-height: 190px; overflow-y: auto; }
-.bot-q { text-align: left; background: transparent; border: 1px solid rgba(200,168,75,.35); border-radius: 2px; color: var(--gold-warm); font-family: 'DM Sans', sans-serif; font-size: 12px; padding: 8px 13px; cursor: pointer; transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease; }
-@media (hover: hover) and (pointer: fine) { .bot-q:hover { background: rgba(200,168,75,.08); border-color: var(--gold); } }
+/* Les questions vivent dans le HTML, pas dans un script : elles se lisent
+   même sans JavaScript, et Google les voit sans exécuter de code. */
+.faq-list { max-height: 460px; overflow-y: auto; }
+.faq-item { border-top: 1px solid rgba(255,255,255,.07); }
+.faq-item:first-child { border-top: none; }
+.faq-item summary {
+  cursor: pointer; list-style: none; display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 15px 18px; font-size: 13.5px; line-height: 1.5; color: var(--gold-warm);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; color: var(--gold); font-size: 15px; line-height: 1; }
+.faq-item[open] summary { color: var(--white); background: rgba(200,168,75,.05); }
+.faq-item[open] summary::after { content: '−'; }
+.faq-a { padding: 2px 18px 16px; font-size: 13.5px; line-height: 1.72; color: var(--text); }
+.faq-a strong { color: var(--gold-warm); font-weight: 500; }
+@media (hover: hover) and (pointer: fine) { .faq-item summary:hover { color: var(--white); } }
 .bot-note { font-size: 12px; color: rgba(255,255,255,.4); padding: 0 18px 14px; }
 .bot-note a { color: var(--gold-warm); }
 
@@ -870,7 +876,43 @@ button, [role="button"], .btn, .btn-primary, .btn-ghost, .btn-submit, .nb, .nb-c
 
 /* ── POLISH unslop : emphase par la couleur, jamais par l'italique ── */
 em { font-style: normal; }
+
+/* ═══════════════════════════════════════════════════════════════
+   CARTE POSTALE — le grain et la saison
+   Réversible d'un seul bloc : supprimer ce qui suit, et la line
+   « data-saison » dans le script du <head>. Rien d'autre à défaire.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Le grain : une couche fixe, très légère, qui enlève le lissé numérique.
+   1,4 Ko, aucune image téléchargée, aucun impact sur le poids de page. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: .045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+@media print { body::before { display: none; } }
+
+/* La saison : quatre teintes voisines, jamais un thème. L'accent d'or
+   glisse de quelques degrés — assez pour qu'on sente le temps passer,
+   pas assez pour qu'on voie un site différent. */
+html[data-saison="printemps"] { --gold: #B3A478; --gold-warm: #DACD9F; }
+html[data-saison="ete"]       { --gold: #C09A4E; --gold-warm: #E0C183; }
+html[data-saison="automne"]   { --gold: #B08A5A; --gold-warm: #D8B98A; }
+html[data-saison="hiver"]     { --gold: #AFA695; --gold-warm: #D6CFC0; }
 </style>
+<script>
+/* La saison : une ligne de calcul, pas de stockage, pas de cookie, pas d'appel réseau.
+   L'accent change avec le mois ; tout le reste du site reste identique. */
+(function () {
+  var m = new Date().getMonth();
+  document.documentElement.setAttribute('data-saison',
+    (m === 11 || m < 2) ? 'hiver' : (m < 5) ? 'printemps' : (m < 8) ? 'ete' : 'automne');
+})();
+</script>
 </head>
 <body>
 
@@ -1245,10 +1287,10 @@ em { font-style: normal; }
 <section class="sec bot-sec" id="faq" data-motion="section">
   <span class="eyebrow">Questions fréquentes</span>
   <h2 class="h2">Une question ? <em>La réponse est juste là.</em></h2>
-  <p class="lead" style="margin-top:14px;">Les questions qu'on me pose le plus souvent — tarifs, délais, matériel, urgences, cérémonies, salles. Cliquez, et la réponse s'affiche. Pour tout le reste, un message suffit.</p>
+  <p class="lead" style="margin-top:14px;">Les questions qu'on me pose le plus souvent — tarifs, délais, matériel, urgences, cérémonies, salles. Elles sont toutes sur cette page, ouvertes d'un clic, lisibles sans script. Pour tout le reste, un message suffit.</p>
   <div class="bot-wrap">
     <div class="bot-intro">
-      <p><strong style="color:var(--gold-warm)">Comment ça marche :</strong> cliquez sur une question, la réponse s'affiche. Vous pouvez enchaîner plusieurs questions — l'historique reste visible.</p>
+      <p><strong style="color:var(--gold-warm)">Comment ça marche :</strong> ouvrez une question, la réponse se déplie juste en dessous. Vous pouvez en ouvrir plusieurs ; elles restent toutes là.</p>
       <p>Les réponses couvrent les tarifs, les délais, les zones d'intervention, les urgences, le matériel, les cérémonies religieuses et la collaboration avec les salles et les organisateurs.</p>
       <p class="fine">Les réponses sont écrites par Laurent, pas générées automatiquement : ce que vous lisez est ce que je vous répondrai.</p>
     </div>
@@ -1257,10 +1299,23 @@ em { font-style: normal; }
         <span class="bot-dot"></span>
         <span class="bot-title">Questions — réponses par Laurent</span>
       </div>
-      <div class="bot-log" id="bot-log">
-        <div class="bot-msg bot">Bonjour. Voici les questions les plus fréquentes. Choisissez, et je réponds tout de suite.</div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Combien ça coûte ?</summary><div class="faq-a">Aucune grille de prix sur ce site, et c'est volontaire : un chiffre annoncé sans avoir vu la salle est un chiffre inventé. Trois accompagnements servent à situer la demande — <strong>Pack Sonorisation &amp; Installation</strong>, <strong>Accompagnement Jour J</strong>, <strong>Préparation &amp; Coordination complète</strong>. Ensuite je viens voir, puis vous recevez un <strong>devis qui s'ouvre sur une page</strong> : ce qui est prévu, ce que ça change, le total. Le détail et les conditions suivent. Sans engagement, et sans relance de ma part.</div></details>
+        <details class="faq-item"><summary>Sous quel délai j'ai ma réponse ?</summary><div class="faq-a"><strong>Sous 24 h</strong>, directement de moi. On convient ensuite d'un passage — le devis arrive après la visite, pas avant. Pour une date proche, dites-le dès le message : l'urgence passe devant.</div></details>
+        <details class="faq-item"><summary>Vous intervenez où ?</summary><div class="faq-a">Basé à <strong>Fontenay-sous-Bois</strong> : je suis à moins d'une heure du <strong>93</strong>, du <strong>94</strong> et de l'ouest du <strong>77</strong> — c'est le périmètre où je viens voir une salle avant de chiffrer. Le reste de l'<strong>Île-de-France</strong> sur date. Sur projet, j'interviens aussi <strong>partout en France</strong> et ponctuellement <strong>en Europe</strong> — j'ai tourné avec des productions pendant des années.</div></details>
+        <details class="faq-item"><summary>Mon prestataire vient d'annuler</summary><div class="faq-a">C'est le scénario que je connais : matériel prêt, et je peux être là <strong>en quelques heures</strong> en Île-de-France, parfois le matin même. Écrivez-moi directement — ce genre de demande passe en priorité.</div></details>
+        <details class="faq-item"><summary>Le matériel est-il compris ?</summary><div class="faq-a">Le devis prévoit une base technique et l'installation, le câblage et l'assistance. Les éléments affichés sur le site sont des <strong>exemples</strong> : je précise avec vous le matériel adapté à votre événement, votre lieu et votre budget dans le devis.</div></details>
+        <details class="faq-item"><summary>Mon budget est serré</summary><div class="faq-a">Ce n'est pas un frein, c'est un point de départ. Je vous dis honnêtement <strong>ce qui est nécessaire et ce qui ne l'est pas</strong> : on part du strict nécessaire et on ajoute. Le but, c'est que la technique convienne à votre budget — pas l'inverse.</div></details>
+        <details class="faq-item"><summary>Mariage religieux, baptême : comment ça se passe ?</summary><div class="faq-a">Je m'adapte au lieu de culte et à son acoustique, je respecte les consignes de la paroisse, l'autorisation de sonorisation et les horaires. Tenue correcte, câblage caché, matériel rangé, <strong>lieu rendu comme on me l'a confié</strong>. Puis on bascule sur la réception si vous le souhaitez.</div></details>
+        <details class="faq-item"><summary>Enterrement, cérémonie funèbre</summary><div class="faq-a">Un accompagnement sobre et digne : micro et diffusion pour les interventions, lecture d'éloges, projection d'un montage vidéo si vous en avez un, puis la musique selon le déroulé. Aucun câble dans le cortège, et le matériel se range avant la fin de la cérémonie.</div></details>
+        <details class="faq-item"><summary>Vous travaillez pour des salles et des lieux ?</summary><div class="faq-a">Oui : <strong>installation, tests son et lumière sur votre parc, dépose après l'événement</strong>, et facturation directe à vos clients. Vous proposez un lieu premium avec une technique qui tient la promesse, sans gérer un technicien la nuit.</div></details>
+        <details class="faq-item"><summary>Je suis organisateur ou traiteur</summary><div class="faq-a">Un <strong>interlocuteur unique</strong>, un rétroplanning technique clair à transmettre au couple et aux autres prestataires, et une coordination à l'heure au moment du montage. Le périmètre et les conditions se fixent une fois, puis valent pour chaque date — mentionnez-le dans la demande.</div></details>
+        <details class="faq-item"><summary>Qui gère le déroulé le jour J ?</summary><div class="faq-a">Selon l'accompagnement : une <strong>assistance technique</strong> sur le pack Sonorisation, ou une <strong>présence complète</strong> de l'installation à la clôture sur les accompagnements Jour J et Coordination. Dans les deux cas, si quelque chose ne va pas, ça ne vous parvient pas — c'est mon travail.</div></details>
+        <details class="faq-item"><summary>J'ai vécu votre événement</summary><div class="faq-a">Transmettez-moi un mot et une photo : c'est publié sur <strong>Instagram @laulogistic</strong> et, avec votre accord, dans « Des mots d'invités » ici même. Les soirs passés sont la meilleure présentation de ce site.</div></details>
+        <details class="faq-item"><summary>Les lieux demandent des documents</summary><div class="faq-a">Oui, c'est fréquent : câblage sécurisé, documents utiles et contraintes de sécurité selon le lieu. Si une attestation d'assurance est exigée, dites-le dès la demande : je vous réponds avant tout engagement. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire.</div></details>
+        <details class="faq-item"><summary>Et si le plan change ?</summary><div class="faq-a">Ça arrive tout le temps, et c'est prévu : je suis <strong>mobile et disponible</strong>. Vous me prévenez, j'adapte. Un besoin peut se régler simplement — c'est souvent comme ça que les événements se jouent.</div></details>
+        <details class="faq-item"><summary>Comment obtenir un devis ?</summary><div class="faq-a">Le formulaire ci-dessus est court : date, lieu, type d'événement, nombre de personnes. Je vous réponds <strong>personnellement sous 24 h</strong> avec une proposition adaptée. Ou écrivez-moi directement si c'est plus simple.</div></details>
       </div>
-      <div class="bot-actions" id="bot-actions"></div>
       <div class="bot-note">Une question plus précise ? <a href="#devis">Écrivez-moi directement</a> — réponse sous 24 h.</div>
     </div>
   </div>
@@ -1490,90 +1545,6 @@ function closeNav() {
 document.querySelectorAll('#nav-links a, .foot-links a').forEach(function(a) {
   a.addEventListener('click', closeNav);
 });
-
-/* ─── QUESTIONS FRÉQUENTES (réponses écrites par Laurent) ─── */
-(function() {
-  var FAQ = [
-    { q: "Combien ça coûte ?",
-      a: "Aucune grille de prix sur ce site, et c'est volontaire : un chiffre annoncé sans avoir vu la salle est un chiffre inventé. Trois accompagnements servent à situer la demande — <b>Pack Sonorisation &amp; Installation</b>, <b>Accompagnement Jour J</b>, <b>Préparation &amp; Coordination complète</b>. Ensuite je viens voir, puis vous recevez un <b>devis qui s'ouvre sur une page</b> : ce qui est prévu, ce que ça change, le total. Le détail et les conditions suivent. Sans engagement, et sans relance de ma part." },
-    { q: "Sous quel délai j'ai ma réponse ?",
-      a: "<b>Sous 24 h</b>, directement de moi. On convient ensuite d'un passage — le devis arrive après la visite, pas avant. Pour une date proche, dites-le dès le message : l'urgence passe devant." },
-    { q: "Vous intervenez où ?",
-      a: "Basé à <b>Fontenay-sous-Bois</b> : je suis à moins d'une heure du <b>93</b>, du <b>94</b> et de l'ouest du <b>77</b> — c'est le périmètre où je viens voir une salle avant de chiffrer. Le reste de l'<b>Île-de-France</b> sur date. Sur projet, j'interviens aussi <b>partout en France</b> et ponctuellement <b>en Europe</b> — j'ai tourné avec des productions pendant des années." },
-    { q: "Mon prestataire vient d'annuler",
-      a: "C'est le scénario que je connais : matériel prêt, et je peux être là <b>en quelques heures</b> en Île-de-France, parfois le matin même. Écrivez-moi directement — ce genre de demande passe en priorité." },
-    { q: "Le matériel est-il compris ?",
-      a: "Le devis prévoit une base technique et l’installation, le câblage et l’assistance. Les éléments affichés sur le site sont des <b>exemples</b> : je précise avec vous le matériel adapté à votre événement, votre lieu et votre budget dans le devis." },
-    { q: "Mon budget est serré",
-      a: "Ce n'est pas un frein, c'est un point de départ. Je vous dis honnêtement <b>ce qui est nécessaire et ce qui ne l'est pas</b> : on part du strict nécessaire et on ajoute. Le but, c'est que la technique convienne à votre budget — pas l'inverse." },
-    { q: "Mariage religieux, baptême : comment ça se passe ?",
-      a: "Je m'adapte au lieu de culte et à son acoustique, je respecte les consignes de la paroisse, l'autorisation de sonorisation et les horaires. Tenue correcte, câblage caché, matériel rangé, <b>lieu rendu comme on me l'a confié</b>. Puis on bascule sur la réception si vous le souhaitez." },
-    { q: "Enterrement, cérémonie funèbre",
-      a: "Un accompagnement sobre et digne : micro et diffusion pour les interventions, lecture d'éloges, projection d'un montage vidéo si vous en avez un, puis la musique selon le déroulé. Aucun câble dans le cortège, et le matériel se range avant la fin de la cérémonie." },
-    { q: "Vous travaillez pour des salles et des lieux ?",
-      a: "Oui : <b>installation, tests son et lumière sur votre parc, dépose après l'événement</b>, et facturation directe à vos clients. Vous proposez un lieu premium avec une technique qui tient la promesse, sans gérer un technicien la nuit." },
-    { q: "Je suis organisateur ou traiteur",
-      a: "Un <b>interlocuteur unique</b>, un rétroplanning technique clair à transmettre au couple et aux autres prestataires, et une coordination à l'heure au moment du montage. Le périmètre et les conditions se fixent une fois, puis valent pour chaque date — mentionnez-le dans la demande." },
-    { q: "Qui gère le déroulé le jour J ?",
-      a: "Selon l'accompagnement : une <b>assistance technique</b> sur le pack Sonorisation, ou une <b>présence complète</b> de l'installation à la clôture sur les accompagnements Jour J et Coordination. Dans les deux cas, si quelque chose ne va pas, ça ne vous parvient pas — c'est mon travail." },
-    { q: "J'ai vécu votre événement",
-      a: "Transmettez-moi un mot et une photo : c'est publié sur <b>Instagram @laulogistic</b> et, avec votre accord, dans « Des mots d'invités » ici même. Les soirs passés sont la meilleure présentation de ce site." },
-    { q: "Les lieux demandent des documents",
-      a: "Oui, c'est fréquent : câblage sécurisé, documents utiles et contraintes de sécurité selon le lieu. Si une attestation d'assurance est exigée, dites-le dès la demande : je vous réponds avant tout engagement. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire." },
-    { q: "Et si le plan change ?",
-      a: "Ça arrive tout le temps, et c'est prévu : je suis <b>mobile et disponible</b>. Vous me prévenez, j'adapte. Un besoin peut se régler simplement — c'est souvent comme ça que les événements se jouent." },
-    { q: "Comment obtenir un devis ?",
-      a: "Le formulaire ci-dessus est court : date, lieu, type d'événement, nombre de personnes. Je vous réponds <b>personnellement sous 24 h</b> avec une proposition adaptée. Ou écrivez-moi directement si c'est plus simple." }
-  ];
-
-  var log = document.getElementById('bot-log');
-  var actions = document.getElementById('bot-actions');
-
-  function addMsg(html, who) {
-    var d = document.createElement('div');
-    d.className = 'bot-msg ' + who;
-    d.innerHTML = html;
-    log.appendChild(d);
-    log.scrollTop = log.scrollHeight;
-  }
-
-  function renderActions() {
-    actions.innerHTML = '';
-    FAQ.forEach(function(item, i) {
-      if (item.used) return;
-      var b = document.createElement('button');
-      b.className = 'bot-q';
-      b.type = 'button';
-      b.textContent = item.q;
-      b.onclick = function() { ask(i); };
-      actions.appendChild(b);
-    });
-    if (FAQ.every(function(item) { return item.used; })) {
-      var r = document.createElement('button');
-      r.className = 'bot-q';
-      r.type = 'button';
-      r.textContent = 'Recommencer';
-      r.onclick = reset;
-      actions.appendChild(r);
-    }
-  }
-
-  function ask(i) {
-    var item = FAQ[i];
-    item.used = true;
-    addMsg(item.q, 'user');
-    addMsg(item.a, 'bot');
-    renderActions();
-  }
-
-  function reset() {
-    FAQ.forEach(function(item) { item.used = false; });
-    log.innerHTML = '<div class="bot-msg bot">Bonjour. Voici les questions les plus fréquentes. Choisissez, et je réponds tout de suite.</div>';
-    renderActions();
-  }
-
-  renderActions();
-})();
 
 /* ─── FORMULAIRE → FORMSPREE ─── */
 function sEV() {
