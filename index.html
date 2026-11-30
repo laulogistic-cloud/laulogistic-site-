@@ -40,30 +40,16 @@
   "@type": "Service",
   "name": "Laulogistic — Accompagnement événementiel, sonorisation et régie mobile",
   "serviceType": "Exemples de solutions techniques pour événements : son, micros, lumière, ambiance, installation et assistance technique (Île-de-France)",
-  "description": "Accompagnement technique des événements : mariages, cérémonies religieuses, fêtes de famille, galas d'associations, événements culturels. Le matériel est proposé selon le besoin, le lieu et le budget ; devis sous 24h.",
-  "provider": {
-    "@type": "Organization",
-    "@id": "https://www.laulogistic.com/#organisation",
-    "name": "Laulogistic",
-    "url": "https://www.laulogistic.com/",
-    "founder": { "@type": "Person", "name": "Laurent Moïse" },
-    "email": "contact@laulogistic.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Fontenay-sous-Bois",
-      "postalCode": "94120",
-      "addressRegion": "Val-de-Marne",
-      "addressCountry": "FR"
-    }
-  },
+  "description": "Accompagnement technique des événements : mariages, cérémonies religieuses, fêtes de famille, galas d'associations, événements culturels. Le matériel est proposé selon le besoin, le lieu et le budget ; réponse sous 24 h, devis remis après la visite du lieu.",
+  "provider": { "@id": "https://www.laulogistic.com/#organisation" },
   "areaServed": [
     { "@type": "AdministrativeArea", "name": "Île-de-France" },
     { "@type": "Country", "name": "France" }
   ],
   "offers": [
-    { "@type": "Offer", "name": "Pack Sonorisation & Installation", "description": "Mariage religieux, baptême, communion : micro de l'officiant, sono adaptée au lieu de culte, musique d'entrée et de sortie, installation et tests compris. Base 3 h. Sur devis." },
-    { "@type": "Offer", "name": "Accompagnement Jour J (bras droit mobile)", "description": "Vin d'honneur, dîner, soirée : tout le dispositif de la formule Cérémonie, son et lumière, micros pour les discours, musique puis piste de danse. Base 6 h. Sur devis." },
-    { "@type": "Offer", "name": "Préparation & Coordination complète", "description": "Gala associatif, AG, séminaire, concert : son multi-zones, micros multiples, éclairage scénique, régie et coordination. Base 8 h. Sur devis." },
+    { "@type": "Offer", "name": "Pack Sonorisation & Installation", "description": "Mariage religieux, baptême, communion : micro de l'officiant, sono adaptée au lieu de culte, musique d'entrée et de sortie, installation et tests compris. Sur devis." },
+    { "@type": "Offer", "name": "Accompagnement Jour J (bras droit mobile)", "description": "Vin d'honneur, dîner, soirée : tout le dispositif de la formule Cérémonie, son et lumière, micros pour les discours, musique puis piste de danse. Sur devis." },
+    { "@type": "Offer", "name": "Préparation & Coordination complète", "description": "Gala associatif, AG, séminaire, concert : son multi-zones, micros multiples, éclairage scénique, régie et coordination. Sur devis." },
     { "@type": "Offer", "name": "Formule sur mesure", "description": "Selon votre lieu, votre jauge et votre durée. Sur devis." }
   ]
 }
@@ -864,7 +850,7 @@ button, [role="button"], .btn, .btn-primary, .btn-ghost, .btn-submit, .nb, .nb-c
 }
 
 /* ─── CHOIX DU PUBLIC (accueil) ─── */
-.choix { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+.choix { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
 .choix-card {
   display: flex; flex-direction: column; text-decoration: none;
   background: var(--navy-card); border: 1px solid var(--line); border-radius: 2px;
@@ -875,8 +861,10 @@ button, [role="button"], .btn, .btn-primary, .btn-ghost, .btn-submit, .nb, .nb-c
 .choix-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--white); line-height: 1.25; margin-bottom: 10px; }
 .choix-card p { font-size: 13.5px; line-height: 1.7; color: var(--text-dim); margin-bottom: 18px; flex-grow: 1; }
 .choix-a { font-size: 12.5px; font-weight: 500; letter-spacing: .01em; color: var(--gold-warm); }
-@media (max-width: 760px) {
+@media (max-width: 980px) {
   .choix { grid-template-columns: 1fr; gap: 14px; }
+}
+@media (max-width: 760px) {
   .choix-card { padding: 24px 22px; }
 }
 
@@ -908,7 +896,7 @@ em { font-style: normal; }
   <div class="hero-inner">
     <div class="hero-badge">Île-de-France · Sonorisation · Installation · Accompagnement terrain</div>
     <h1 data-motion="title">Qu'on entende chaque mot, <em>jusqu'au dernier rang</em>.</h1>
-    <p class="hero-sub">Que vous prépariez un mariage, une cérémonie religieuse, un gala associatif ou un événement d'agence, je vous accompagne sur le terrain pour que tout se déroule simplement&nbsp;: sonorisation claire, installation, coordination des prestataires et gestion des imprévus.</p>
+    <p class="hero-sub">Sonorisation de mariage et de cérémonie en Île-de-France. Que vous prépariez un mariage civil ou religieux, un baptême, un gala associatif ou un événement d'agence, je vous accompagne sur le terrain pour que tout se déroule simplement&nbsp;: son clair jusqu'au dernier rang, installation, coordination des prestataires et gestion des imprévus.</p>
     <div class="hero-quote">Trois choses comptent vraiment : que tout le monde entende les vœux, le discours ou la musique — même au fond de la salle ou en extérieur ; que quelqu'un de fiable branche, règle et surveille pendant que vous êtes avec vos invités ; et qu'on vous écrive noir sur blanc ce qui est compris, et ce qui ne l'est pas.</div>
     <a class="btn-primary" href="#devis">Parlons de votre événement</a>
     <a class="btn-ghost" href="#packs" style="margin-left:10px;">Voir les trois accompagnements</a>
@@ -922,22 +910,28 @@ em { font-style: normal; }
 
 <!-- ══════════ CHOIX DU PUBLIC ══════════ -->
 <section class="sec" id="choix" data-motion="section">
-  <span class="eyebrow">Deux façons de faire appel à moi</span>
-  <h2 class="h2">Un événement à sonoriser. <em>Ou un lieu qui sonne mal.</em></h2>
+  <span class="eyebrow">Trois façons de faire appel à moi</span>
+  <h2 class="h2">Un événement à sonoriser. Un lieu qui sonne mal. <em>Ou un projet que vous portez pour quelqu'un.</em></h2>
   <div class="rule"></div>
-  <p class="lead">Ce ne sont pas les mêmes besoins, ni le même déroulé : un événement se prépare autour d'une date, une installation s'entretient dans la durée. Choisissez votre porte — je vous guide vers celle qui vous concerne, et vous ne tomberez pas sur un formulaire prévu pour l'autre.</p>
+  <p class="lead">Ce ne sont pas les mêmes besoins, ni le même déroulé : un événement se prépare autour d'une date, une installation s'entretient dans la durée, un projet confié se juge sur la tenue du jour J. Choisissez votre porte — je vous guide vers celle qui vous concerne, et vous ne tomberez pas sur un formulaire prévu pour une autre.</p>
   <div class="choix">
     <a class="choix-card" href="#devis">
-      <span class="choix-k">Particulier · association</span>
+      <span class="choix-k">Mariage · famille · association</span>
       <h3>J'organise un événement</h3>
       <p>Mariage, cérémonie, fête de famille, gala : je pose le son, les micros et la lumière, je reste pendant la soirée et je range en partant.</p>
       <span class="choix-a">Voir les événements et les accompagnements →</span>
     </a>
     <a class="choix-card" href="professionnels/">
-      <span class="choix-k">Bar · restaurant · salle · entreprise</span>
+      <span class="choix-k">Bar · restaurant · salle · collectivité</span>
       <h3>Je gère un établissement</h3>
       <p>Votre installation existe déjà mais ne tient pas la promesse. Je viens l'écouter, je la règle, et je remplace seulement ce qui ne peut plus servir.</p>
       <span class="choix-a">Découvrir l'accompagnement professionnel →</span>
+    </a>
+    <a class="choix-card" href="#devis">
+      <span class="choix-k">Agence · collectif · wedding planner</span>
+      <h3>Je réponds de la technique à votre place</h3>
+      <p>Vous gardez la relation client et le déroulé : je prends le son, la lumière et la logistique, je deviens votre référent technique, et je réponds de cette partie jusqu'au démontage.</p>
+      <span class="choix-a">Décrire le projet que vous portez →</span>
     </a>
   </div>
 </section>
@@ -1214,7 +1208,7 @@ em { font-style: normal; }
     <div>
       <div class="pro-band-k">Vous êtes un professionnel ?</div>
       <p class="pro-band-t">Un événement professionnel ne tolère pas l'approximation. Je prends le relais sur la technique, je coordonne avec le lieu et les intervenants, et je reste présent quand le déroulé change.</p>
-      <div class="pro-band-c">Bars · Restaurants · Salles · Associations · Entreprises</div>
+      <div class="pro-band-c">Bars · Restaurants · Salles · Collectivités · Agences · Wedding planners</div>
     </div>
     <span class="pro-band-a">L'accompagnement professionnel →</span>
   </a>
@@ -1357,7 +1351,7 @@ em { font-style: normal; }
       </div>
       <button type="button" class="btn-submit" onclick="sEV()">Envoyer — réponse sous 24h</button>
       <div class="snote">Devis personnalisé · Laurent vous répond directement</div>
-      <p class="snote" style="margin-top:16px;">Vous êtes un professionnel (bar, restaurant, salle, association) ? Ce formulaire est prévu pour un événement — <a href="professionnels/#devis-pro" style="color:var(--gold-warm);">utilisez la demande professionnelle</a>.</p>
+      <p class="snote" style="margin-top:16px;">Vous êtes un professionnel (bar, restaurant, salle, collectivité, agence) ? Ce formulaire est prévu pour un événement — <a href="professionnels/#devis-pro" style="color:var(--gold-warm);">utilisez la demande professionnelle</a>.</p>
       <div class="ok" id="ok-event">
         <h3>C'est envoyé.</h3>
         <p>Merci. Je vous réponds sous 24 h — souvent pour convenir d'un passage, parfois pour vous dire que trois réglages suffisent.</p>
@@ -1384,7 +1378,7 @@ em { font-style: normal; }
         <div><div class="cc-val">Fontenay-sous-Bois · 93 · 94 · 77</div><div class="cc-sub">Île-de-France sur date · France et Europe sur projet</div></div>
       </div>
       <div class="cc-line">
-        <div><div class="cc-val">SIRET 525 273 330 00031</div><div class="cc-sub">Laurent Moïse, prestataire indépendant · attestation d’assurance et documents disponibles sur demande</div></div>
+        <div><div class="cc-val">SIRET 525 273 330 00031</div><div class="cc-sub">Laurent Moïse, prestataire indépendant · devis remis après visite du lieu</div></div>
       </div>
     </div>
     <div class="cc-note">
@@ -1525,7 +1519,7 @@ document.querySelectorAll('#nav-links a, .foot-links a').forEach(function(a) {
     { q: "J'ai vécu votre événement",
       a: "Transmettez-moi un mot et une photo : c'est publié sur <b>Instagram @laulogistic</b> et, avec votre accord, dans « Des mots d'invités » ici même. Les soirs passés sont la meilleure présentation de ce site." },
     { q: "Les lieux demandent des documents",
-      a: "Oui, c'est fréquent : <b>attestation d'assurance</b> sur demande, câblage sécurisé et documents utiles selon le lieu. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire." },
+      a: "Oui, c'est fréquent : câblage sécurisé, documents utiles et contraintes de sécurité selon le lieu. Si une attestation d'assurance est exigée, dites-le dès la demande : je vous réponds avant tout engagement. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire." },
     { q: "Et si le plan change ?",
       a: "Ça arrive tout le temps, et c'est prévu : je suis <b>mobile et disponible</b>. Vous me prévenez, j'adapte. Un besoin peut se régler simplement — c'est souvent comme ça que les événements se jouent." },
     { q: "Comment obtenir un devis ?",
