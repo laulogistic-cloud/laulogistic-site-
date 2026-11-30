@@ -102,20 +102,24 @@ body {
 }
 
 :root {
-  --nav:          rgba(185,160,108,.08);
+  --nav:          rgb(var(--gold-rgb) / .08);
   --navy:         #050B17;
   --navy-mid:     #0B132B;
   --navy-card:    #10182C;
   --navy-light:   #151D36;
-  --gold:         #B9A06C;
-  --gold-warm:    #D9BF8C;
-  --gold-pale:    rgba(185,160,108,.10);
+  /* Une seule source pour l'or : les canaux. Les transparences en dérivent
+     (rgb(var(--gold-rgb) / .18)), donc la saison n'a qu'un chiffre à changer. */
+  --gold-rgb:      185 160 108;
+  --gold:          rgb(var(--gold-rgb));
+  --gold-warm-rgb: 217 191 140;
+  --gold-warm:     rgb(var(--gold-warm-rgb));
+  --gold-pale:    rgb(var(--gold-rgb) / .10);
   --white:        #FFFFFF;
   --cream:        #F5F1EC;
   --text:         rgba(255,255,255,.88);
   --text-dim:     rgba(255,255,255,.56);
-  --line:         rgba(185,160,108,.16);
-  --warm-line:    rgba(185,160,108,.18);
+  --line:         rgb(var(--gold-rgb) / .16);
+  --warm-line:    rgb(var(--gold-rgb) / .18);
   --max:          1140px;
   --pad:          clamp(1.2rem, 6vw, 3rem);
   --ease-out:     cubic-bezier(0.25, 0.8, 0.25, 1);
@@ -124,7 +128,7 @@ body {
   /* Impeccable design tokens — strict typography, calibrated color, anti-generic UI */
   --tone-primary: var(--gold-warm);
   --tone-secondary: var(--gold);
-  --tone-accent:    #8c7428;
+  --tone-accent:    var(--gold);
   --type-scale:     'Cormorant Garamond', serif;
   --spacing-unit:   1rem;
 }
@@ -137,7 +141,7 @@ body {
   background: rgba(5,11,23,.94);
   backdrop-filter: blur(14px) saturate(120%);
   -webkit-backdrop-filter: blur(14px) saturate(120%);
-  border-bottom: 1px solid rgba(185,160,108,.18);
+  border-bottom: 1px solid rgb(var(--gold-rgb) / .18);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -235,7 +239,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 
 /* ─── HERO HOME ─── */
 .hero-home {
-  background: radial-gradient(1200px 800px at 50% -10%, rgba(185,160,108,.08), transparent 60%), var(--navy);
+  background: radial-gradient(1200px 800px at 50% -10%, rgb(var(--gold-rgb) / .08), transparent 60%), var(--navy);
   padding: clamp(110px, 18vw, 190px) var(--pad);
   position: relative; overflow: hidden;
   text-align: center;
@@ -320,7 +324,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   font-size: 13.5px;
   letter-spacing: .01em;
   padding: 14px 24px;
-  border: 1px solid rgba(185,160,108,.4);
+  border: 1px solid rgb(var(--gold-rgb) / .4);
   border-radius: 8px;
   cursor: pointer;
   text-decoration: none;
@@ -330,7 +334,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   .btn-ghost:hover {
     border-color: var(--gold-warm);
     color: var(--white);
-    background: rgba(185,160,108,.06);
+    background: rgb(var(--gold-rgb) / .06);
   }
 }
 
@@ -342,7 +346,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   background: var(--navy-card); border: 1px solid var(--line); border-radius: 2px;
   padding: 26px 24px; transition: border-color var(--dur-fast) ease, transform var(--dur-base) var(--ease-out);
 }
-@media (hover: hover) and (pointer: fine) { .search-card:hover { border-color: rgba(185,160,108,.45); background: var(--navy-light); } }
+@media (hover: hover) and (pointer: fine) { .search-card:hover { border-color: rgb(var(--gold-rgb) / .45); background: var(--navy-light); } }
 .search-ico { color: var(--gold-warm); margin-bottom: 14px; display: block; }
 .search-ico svg { width: 22px; height: 22px; stroke-width: 1.5; display: block; }
 .ub-ico { color: var(--gold-warm); flex: 0 0 auto; padding-top: 2px; }
@@ -353,7 +357,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .search-card p { font-size: 13px; color: var(--text-dim); line-height: 1.65; }
 .human-note {
   display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: center;
-  margin-top: 34px; padding: 24px; background: rgba(200,168,75,.06);
+  margin-top: 34px; padding: 24px; background: rgb(var(--gold-rgb) / .06);
   border: 1px solid var(--warm-line); border-radius: 2px;
 }
 .human-note img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; filter: saturate(.8); }
@@ -383,8 +387,8 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   transition: background-color var(--dur-fast) ease;
 }
 .step:last-child { border-right: none; }
-@media (hover: hover) and (pointer: fine) { .step:hover { background: rgba(200,168,75,.05); } }
-.step-num { font-family: 'Cormorant Garamond', serif; font-size: 32px; color: #8c7428; margin-bottom: 12px; display: block; }
+@media (hover: hover) and (pointer: fine) { .step:hover { background: rgb(var(--gold-rgb) / .05); } }
+.step-num { font-family: 'Cormorant Garamond', serif; font-size: 32px; color: var(--gold); margin-bottom: 12px; display: block; }
 .step-title { font-size: 14px; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
 .step-desc { font-size: 12px; color: #5a4a1a; line-height: 1.6; }
 
@@ -424,7 +428,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   transform: translateX(-50%);
   width: min(80%, 900px);
   height: 1px;
-  background: rgba(185,160,108,.28);
+  background: rgb(var(--gold-rgb) / .28);
 }
 .story-inner {
   max-width: 820px;
@@ -459,8 +463,8 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .pack-always-t { font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 14px; }
 .pack-always .ref-strip { margin-top: 0; }
 .pack { background: var(--navy-card); border: 1px solid var(--line); border-radius: 2px; padding: 28px 24px; display: flex; flex-direction: column; transition: border-color var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); }
-@media (hover: hover) and (pointer: fine) { .pack:hover { border-color: rgba(185,160,108,.45); } }
-.pack.best { border-color: rgba(200,168,75,.55); background: var(--navy-light); }
+@media (hover: hover) and (pointer: fine) { .pack:hover { border-color: rgb(var(--gold-rgb) / .45); } }
+.pack.best { border-color: rgb(var(--gold-rgb) / .55); background: var(--navy-light); }
 .pack-flag { font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 10px; }
 .pack-price { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; color: var(--gold); line-height: 1; }
 .pack-price small { font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 400; color: var(--text-dim); }
@@ -471,7 +475,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .pack-list { list-style: none; }
 .pack-list li { font-size: 12.5px; color: var(--text); margin-bottom: 8px; display: flex; gap: 8px; }
 .pack-list li::before { content: "✓"; color: var(--gold); }
-.pack-note { margin-top: 34px; padding: 22px; text-align: center; border: 1px solid rgba(200,168,75,.2); border-radius: 2px; background: rgba(200,168,75,.03); }
+.pack-note { margin-top: 34px; padding: 22px; text-align: center; border: 1px solid rgb(var(--gold-rgb) / .2); border-radius: 2px; background: rgb(var(--gold-rgb) / .03); }
 .pack-note p { font-size: 14px; color: var(--white); margin-bottom: 14px; }
 .pack-note .fine { font-size: 12px; color: rgba(255,255,255,.45); margin-bottom: 0; }
 
@@ -488,7 +492,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .bot-intro p { font-size: 14px; color: var(--text); line-height: 1.8; margin-bottom: 14px; }
 .bot-intro .fine { font-size: 12px; color: var(--text-dim); }
 .bot-panel { border: 1px solid var(--line); border-radius: 2px; overflow: hidden; background: var(--navy); }
-.bot-head { padding: 14px 18px; border-bottom: 1px solid var(--line); background: rgba(200,168,75,.05); display: flex; align-items: center; gap: 10px; }
+.bot-head { padding: 14px 18px; border-bottom: 1px solid var(--line); background: rgb(var(--gold-rgb) / .05); display: flex; align-items: center; gap: 10px; }
 .bot-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 .bot-title { font-size: 12.5px; letter-spacing: .02em; color: var(--gold-warm); }
 /* Les questions vivent dans le HTML, pas dans un script : elles se lisent
@@ -502,7 +506,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after { content: '+'; color: var(--gold); font-size: 15px; line-height: 1; }
-.faq-item[open] summary { color: var(--white); background: rgba(200,168,75,.05); }
+.faq-item[open] summary { color: var(--white); background: rgb(var(--gold-rgb) / .05); }
 .faq-item[open] summary::after { content: '−'; }
 .faq-a { padding: 2px 18px 16px; font-size: 13.5px; line-height: 1.72; color: var(--text); }
 .faq-a strong { color: var(--gold-warm); font-weight: 500; }
@@ -524,8 +528,8 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .field textarea { min-height: 110px; resize: vertical; }
 .ch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
 .ch { border: 1px solid var(--line); border-radius: 2px; padding: 11px 13px; cursor: pointer; transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease; user-select: none; }
-@media (hover: hover) and (pointer: fine) { .ch:hover { border-color: rgba(200,168,75,.4); } }
-.ch.sel { border-color: var(--gold); background: rgba(200,168,75,.08); }
+@media (hover: hover) and (pointer: fine) { .ch:hover { border-color: rgb(var(--gold-rgb) / .4); } }
+.ch.sel { border-color: var(--gold); background: rgb(var(--gold-rgb) / .08); }
 .ch-t { font-size: 12.5px; font-weight: 500; color: var(--white); }
 .ch-d { font-size: 11px; color: var(--text-dim); margin-top: 2px; }
 .rgpd { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 20px; }
@@ -539,7 +543,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 }
 @media (hover: hover) and (pointer: fine) { .btn-submit:hover { background: var(--gold-warm); } }
 .snote { text-align: center; font-size: 12px; color: var(--text-dim); margin-top: 12px; }
-.ok { display: none; text-align: center; padding: 40px 24px; border: 1px solid rgba(200,168,75,.4); background: rgba(200,168,75,.06); border-radius: 2px; }
+.ok { display: none; text-align: center; padding: 40px 24px; border: 1px solid rgb(var(--gold-rgb) / .4); background: rgb(var(--gold-rgb) / .06); border-radius: 2px; }
 .ok.show { display: block; }
 .ok h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--gold-warm); margin-bottom: 10px; }
 .ok p { font-size: 14px; color: var(--text); }
@@ -658,7 +662,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
   padding: 28px 26px; display: flex; flex-direction: column;
   transition: border-color var(--dur-base) ease, transform var(--dur-base) ease;
 }
-@media (hover: hover) and (pointer: fine) { .ev-card:hover { border-color: rgba(185,160,108,.45); background: var(--navy-light); } }
+@media (hover: hover) and (pointer: fine) { .ev-card:hover { border-color: rgb(var(--gold-rgb) / .45); background: var(--navy-light); } }
 .ev-k { font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 10px; }
 .ev-card h4 {
   font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600;
@@ -695,7 +699,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 .check-ico {
   width: 20px; height: 20px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
   font-size: 10px; color: var(--gold); border-radius: 2px;
-  background: rgba(200,168,75,.12); border: 1px solid rgba(200,168,75,.3);
+  background: rgb(var(--gold-rgb) / .12); border: 1px solid rgb(var(--gold-rgb) / .3);
 }
 .check-item div:last-child { font-size: 13.5px; color: rgba(255,255,255,.85); line-height: 1.5; }
 
@@ -706,7 +710,7 @@ h2.h1 { margin: .67em 0; } /* un h2 qui garde la tenue d'un h1 */
 
 /* ─── DEMANDE DE RAPPEL (le numéro du visiteur, jamais le mien) ─── */
 .rappel { display: grid; grid-template-columns: 1fr 1.15fr; gap: 30px; align-items: start;
-  border: 1px solid rgba(185,160,108,.18); border-radius: 3px; background: rgba(185,160,108,.05);
+  border: 1px solid rgb(var(--gold-rgb) / .18); border-radius: 3px; background: rgb(var(--gold-rgb) / .05);
   padding: 26px clamp(18px, 3vw, 30px); margin-top: 36px; }
 .rappel-k { display: block; font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 10px; }
 .rappel h3 { font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 600; color: var(--white); line-height: 1.22; margin-bottom: 8px; }
@@ -825,15 +829,15 @@ button, [role="button"], .btn, .btn-primary, .btn-ghost, .btn-submit, .nb, .nb-c
 }
 
 /* ─── BANDEAU PROFESSIONNELS (accueil) ─── */
-.nb-pro { border-left: 1px solid rgba(200,168,75,.25); margin-left: 4px; padding-left: 16px; }
+.nb-pro { border-left: 1px solid rgb(var(--gold-rgb) / .25); margin-left: 4px; padding-left: 16px; }
 .pro-band {
   display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center;
   text-decoration: none; padding: 30px 32px; border-radius: 2px;
-  border: 1px solid rgba(200,168,75,.26); border-left: 3px solid var(--gold);
-  background: rgba(200,168,75,.05);
+  border: 1px solid rgb(var(--gold-rgb) / .26); border-left: 3px solid var(--gold);
+  background: rgb(var(--gold-rgb) / .05);
   transition: border-color .25s, background .25s;
 }
-@media (hover: hover) and (pointer: fine) { .pro-band:hover { border-color: var(--gold); background: rgba(200,168,75,.09); } }
+@media (hover: hover) and (pointer: fine) { .pro-band:hover { border-color: var(--gold); background: rgb(var(--gold-rgb) / .09); } }
 .pro-band-k { font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 10px; }
 .pro-band-t { font-size: 14.5px; line-height: 1.75; color: rgba(255,255,255,.82); max-width: 64ch; margin-bottom: 12px; }
 .pro-band-t strong { color: #fff; font-weight: 500; }
@@ -862,7 +866,7 @@ button, [role="button"], .btn, .btn-primary, .btn-ghost, .btn-submit, .nb, .nb-c
   background: var(--navy-card); border: 1px solid var(--line); border-radius: 2px;
   padding: 30px 28px; transition: border-color .25s, transform .3s, background .25s;
 }
-@media (hover: hover) and (pointer: fine) { .choix-card:hover { border-color: rgba(185,160,108,.45); background: var(--navy-light); } }
+@media (hover: hover) and (pointer: fine) { .choix-card:hover { border-color: rgb(var(--gold-rgb) / .45); background: var(--navy-light); } }
 .choix-k { font-size: 11.5px; letter-spacing: .04em; color: var(--gold-warm); margin-bottom: 12px; }
 .choix-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--white); line-height: 1.25; margin-bottom: 10px; }
 .choix-card p { font-size: 13.5px; line-height: 1.7; color: var(--text-dim); margin-bottom: 18px; flex-grow: 1; }
@@ -898,11 +902,12 @@ body::before {
 
 /* La saison : quatre teintes voisines, jamais un thème. L'accent d'or
    glisse de quelques degrés — assez pour qu'on sente le temps passer,
-   pas assez pour qu'on voie un site différent. */
-html[data-saison="printemps"] { --gold: #B3A478; --gold-warm: #DACD9F; }
-html[data-saison="ete"]       { --gold: #C09A4E; --gold-warm: #E0C183; }
-html[data-saison="automne"]   { --gold: #B08A5A; --gold-warm: #D8B98A; }
-html[data-saison="hiver"]     { --gold: #AFA695; --gold-warm: #D6CFC0; }
+   pas assez pour qu'on voie un site différent. Chaque saison ne change que
+   les canaux : bordures, survols et fonds suivent sans retouche. */
+html[data-saison="printemps"] { --gold-rgb: 179 164 120; --gold-warm-rgb: 218 205 159; }
+html[data-saison="ete"]       { --gold-rgb: 192 154  78; --gold-warm-rgb: 224 193 131; }
+html[data-saison="automne"]   { --gold-rgb: 176 138  90; --gold-warm-rgb: 216 185 138; }
+html[data-saison="hiver"]     { --gold-rgb: 175 166 149; --gold-warm-rgb: 214 207 192; }
 </style>
 <script>
 /* La saison : une ligne de calcul, pas de stockage, pas de cookie, pas d'appel réseau.
