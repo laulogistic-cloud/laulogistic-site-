@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Plan d'implantation type : salle avec quatre points de diffusion, deux micros, régie, chemin de service et entrée des invités">
+  <defs>
+    <style>
+      .bg { fill: #0C1428; }
+      .room { fill: #10182C; stroke: #B9A06C; stroke-width: 1.5; }
+      .service { fill: #0B132B; stroke: #B9A06C; stroke-width: 1; stroke-dasharray: 4 3; }
+      .regie { fill: #151D36; stroke: #D9BF8C; stroke-width: 1.5; }
+      .diff { fill: #B9A06C; stroke: #0C1428; stroke-width: 1.5; }
+      .diff-num { fill: #0C1428; font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .mic { fill: none; stroke: #D9BF8C; stroke-width: 1.8; }
+      .mic-dot { fill: #D9BF8C; }
+      .arrow { fill: none; stroke: #D9BF8C; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .arrow-head { fill: #D9BF8C; }
+      .label { fill: rgba(255,255,255,0.85); font-family: 'DM Sans', sans-serif; font-size: 11px; }
+      .label-dim { fill: rgba(255,255,255,0.55); font-family: 'DM Sans', sans-serif; font-size: 10px; }
+      .label-gold { fill: #D9BF8C; font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600; }
+      .title { fill: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; }
+      .grid { stroke: rgba(185,160,108,0.12); stroke-width: 0.5; }
+      .legend-box { fill: rgba(185,160,108,0.06); stroke: rgba(185,160,108,0.25); stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- fond -->
+  <rect class="bg" width="800" height="520"/>
+
+  <!-- grille légère -->
+  <g class="grid">
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="460" x2="800" y2="460"/>
+  </g>
+
+  <!-- titre -->
+  <text class="title" x="40" y="34">Plan d'implantation type — salle de réception</text>
+  <text class="label-dim" x="40" y="50">Laulogistic · dessiné avant la visite · à valider sur place</text>
+
+  <!-- salle principale -->
+  <rect class="room" x="60" y="70" width="640" height="360" rx="2"/>
+
+  <!-- chemin de service (couloir à droite) -->
+  <rect class="service" x="700" y="70" width="60" height="360" rx="2"/>
+  <text class="label-dim" x="730" y="250" text-anchor="middle" transform="rotate(90 730 250)">chemin de service</text>
+
+  <!-- entrée des invités (bas gauche) -->
+  <g>
+    <line class="arrow" x1="90" y1="430" x2="90" y2="400"/>
+    <polygon class="arrow-head" points="85,405 90,395 95,405"/>
+    <text class="label-gold" x="60" y="448">entrée invités</text>
+  </g>
+
+  <!-- entrée service (haut droit du couloir) -->
+  <g>
+    <line class="arrow" x1="730" y1="70" x2="730" y2="40"/>
+    <polygon class="arrow-head" points="725,45 730,35 735,45"/>
+    <text class="label-dim" x="700" y="28">accès service</text>
+  </g>
+
+  <!-- points de diffusion 1-4 -->
+  <!-- 1 : haut gauche -->
+  <circle class="diff" cx="130" cy="120" r="13"/>
+  <text class="diff-num" x="130" y="120">1</text>
+  <text class="label" x="150" y="116">diffusion 1</text>
+  <text class="label-dim" x="150" y="130">front gauche</text>
+
+  <!-- 2 : haut droit -->
+  <circle class="diff" cx="630" cy="120" r="13"/>
+  <text class="diff-num" x="630" y="120">2</text>
+  <text class="label" x="560" y="116" text-anchor="end">diffusion 2</text>
+  <text class="label-dim" x="560" y="130" text-anchor="end">front droit</text>
+
+  <!-- 3 : fond gauche -->
+  <circle class="diff" cx="130" cy="360" r="13"/>
+  <text class="diff-num" x="130" y="360">3</text>
+  <text class="label" x="150" y="356">diffusion 3</text>
+  <text class="label-dim" x="150" y="370">fond gauche</text>
+
+  <!-- 4 : fond droit -->
+  <circle class="diff" cx="630" cy="360" r="13"/>
+  <text class="diff-num" x="630" y="360">4</text>
+  <text class="label" x="560" y="356" text-anchor="end">diffusion 4</text>
+  <text class="label-dim" x="560" y="370" text-anchor="end">fond droit</text>
+
+  <!-- micro 1 : podium (haut centre) -->
+  <g transform="translate(400,95)">
+    <rect class="mic" x="-4" y="-12" width="8" height="14" rx="4"/>
+    <line class="mic" x1="0" y1="2" x2="0" y2="12"/>
+    <line class="mic" x1="-6" y1="12" x2="6" y2="12"/>
+    <circle class="mic-dot" cx="0" cy="-16" r="2"/>
+  </g>
+  <text class="label" x="400" y="78" text-anchor="middle">micro 1 · podium / officiant</text>
+
+  <!-- micro 2 : mobile (zone invités) -->
+  <g transform="translate(300,260)">
+    <rect class="mic" x="-4" y="-12" width="8" height="14" rx="4"/>
+    <line class="mic" x1="0" y1="2" x2="0" y2="12"/>
+    <line class="mic" x1="-6" y1="12" x2="6" y2="12"/>
+    <circle class="mic-dot" cx="0" cy="-16" r="2"/>
+  </g>
+  <text class="label" x="300" y="242" text-anchor="middle">micro 2 · mobile / discours</text>
+
+  <!-- régie -->
+  <rect class="regie" x="560" y="395" width="110" height="28" rx="2"/>
+  <text class="label-gold" x="615" y="413" text-anchor="middle">régie</text>
+
+  <!-- légende -->
+  <g transform="translate(60,470)">
+    <rect class="legend-box" x="0" y="0" width="700" height="40" rx="2"/>
+    <circle class="diff" cx="20" cy="20" r="8"/>
+    <text class="diff-num" x="20" y="20" font-size="9">1</text>
+    <text class="label" x="34" y="24">point de diffusion numéroté</text>
+    <g transform="translate(210,8)">
+      <rect class="mic" x="-3" y="-9" width="6" height="10" rx="3"/>
+      <line class="mic" x1="0" y1="1" x2="0" y2="8"/>
+      <line class="mic" x1="-4" y1="8" x2="4" y2="8"/>
+    </g>
+    <text class="label" x="222" y="24">micro</text>
+    <rect class="regie" x="290" y="12" width="40" height="16" rx="2"/>
+    <text class="label-gold" x="310" y="24" text-anchor="middle" font-size="9">régie</text>
+    <rect class="service" x="350" y="12" width="40" height="16" rx="2"/>
+    <text class="label-dim" x="370" y="24" text-anchor="middle" font-size="9">service</text>
+    <polygon class="arrow-head" points="420,24 428,16 436,24"/>
+    <text class="label" x="442" y="24">entrée</text>
+  </g>
+</svg>
