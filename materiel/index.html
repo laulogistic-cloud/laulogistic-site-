@@ -6,7 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20fill='%230C1428'/%3E%3Crect%20x='24'%20y='24'%20width='16'%20height='16'%20fill='%23C8A84B'%20transform='rotate(45%2032%2032)'/%3E%3C/svg%3E">
 <title>Parc de sonorisation : enceintes, micros HF, jauges — Laulogistic</title>
 <meta name="description" content="Mon parc son et lumière, classé par jauge : enceintes, micros HF, éclairage. Ce n'est pas de la location — j'installe et j'exploite. Devis après visite.">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://www.laulogistic.com/materiel/">
 <meta property="og:title" content="Parc de sonorisation : enceintes, micros HF, jauges — Laulogistic">
 <meta property="og:description" content="Enceintes, colonnes, micros HF, éclairage : mon parc, classé par taille de besoin, de 80 à 500 personnes. Ce n'est pas de la location — j'installe, je règle et j'exploite sur place.">
@@ -46,7 +46,12 @@
   .situation h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--white); margin-bottom: 10px; }
   .situation p { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
   .plan-wrap { background: var(--navy-mid); border: 1px solid var(--line); border-radius: 2px; padding: 24px; margin-top: 32px; }
-  .plan-wrap svg { width: 100%; height: auto; display: block; }
+  .plan-wrap img, .plan-wrap svg { width: 100%; height: auto; display: block; }
+  .plan-set { margin-top: 30px; display: flex; flex-direction: column; gap: 30px; }
+  .plan-fig { margin: 0; }
+  .plan-fig h3 { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600; color: var(--white); margin-bottom: 6px; }
+  .plan-fig .plan-k { font-size: 13.5px; line-height: 1.7; color: var(--text-dim); margin-bottom: 14px; max-width: 70ch; }
+  .plan-fig .plan-k strong { color: var(--gold-warm); font-weight: 500; }
   .note { border-left: 2px solid var(--gold); padding-left: 18px; margin-top: 24px; }
   .note p { font-size: 13.5px; color: var(--text); line-height: 1.7; }
 </style>
@@ -55,7 +60,7 @@
 
 <!-- ══════════ NAV ══════════ -->
 <nav class="nav">
-  <a class="nav-logo" href="../"><span class="logo-diamond"></span>Laulogistic <span class="logo-suffix"><span style="color:var(--gold-warm)">·</span> Sonorisation &amp; régie mobile</span></a>
+  <a class="nav-logo" href="../"><span class="logo-diamond"></span>Laulogistic <span class="logo-suffix"><span style="color:var(--gold-warm)">·</span> Coordination technique</span></a>
   <button type="button" class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" onclick="toggleNav()">☰</button>
   <div class="nav-links" id="nav-links">
     <a class="nb" href="../#recherche">Vous cherchez</a>
@@ -153,17 +158,39 @@
   <span class="eyebrow">Avant la visite</span>
   <h2 class="h2">Ce que je dessine <em>avant de venir</em>.</h2>
   <div class="rule"></div>
-  <p class="lead">Avant même de me déplacer, je dessine votre salle. Pas pour faire joli : pour vérifier qu'un point de diffusion ne souffle pas dans le micro de l'officiant, que la régie ne bloque pas le passage des serveurs, que l'entrée des invités ne croise pas le chemin de service. Le plan ci-dessous est un exemple type — le vôtre sera différent, mais la logique est la même.</p>
+  <p class="lead">Un mariage, un dîner, un gala : trois salles, trois façons de se tromper. Je dessine avant de venir pour repérer ce qui va se contredire — un point de diffusion qui souffle dans le micro de l'officiant, une régie dans le passage des serveurs, une entrée qui croise le service, des retours qui hurlent sur scène. Votre plan sera différent : c'est la logique qui ne change pas.</p>
 
-  <div class="plan-wrap">
-    <img src="../assets/plan-implantation.svg" alt="Plan d'implantation type : salle avec quatre points de diffusion numérotés, deux micros, régie, chemin de service et entrée des invités" width="800" height="520" loading="lazy">
+  <div class="plan-set">
+    <figure class="plan-fig">
+      <h3>Cas 1 — La cérémonie</h3>
+      <p class="plan-k"><strong>Régie générale.</strong> Une seule voix à porter, du premier banc au dernier. Trois positions de micro, deux points de diffusion à l'avant, deux au fond en retard pour que le dernier rang entende sans que le premier souffre, la régie hors de l'axe du regard, et l'allée du cortège laissée libre.</p>
+      <div class="plan-wrap">
+        <img src="../assets/plan-ceremonie.svg" alt="Plan d'implantation d'une cérémonie : autel et ambon, trois micros, quatre points de diffusion dont deux au fond en retard, régie hors axe, entrée du cortège séparée du chemin de service" width="800" height="520" loading="lazy">
+      </div>
+    </figure>
+
+    <figure class="plan-fig">
+      <h3>Cas 2 — Le dîner et la réception</h3>
+      <p class="plan-k"><strong>Coordination technique.</strong> Le traiteur, le lieu et moi travaillons sur le même document. La régie se pose près du service sans bloquer les serveurs, la piste ne prend pas le passage, et les points de diffusion se répartissent pour qu'on s'entende parler à table et qu'on entende la musique quand vient le moment.</p>
+      <div class="plan-wrap">
+        <img src="../assets/plan-diner.svg" alt="Plan d'implantation d'un dîner : huit tables rondes, piste de danse, buffet, quatre points de diffusion, régie près du chemin de service du traiteur" width="800" height="520" loading="lazy">
+      </div>
+    </figure>
+
+    <figure class="plan-fig">
+      <h3>Cas 3 — Le gala, la conférence</h3>
+      <p class="plan-k"><strong>Coordination et travail en amont.</strong> Scène, écran, retours, plusieurs intervenants qui se succèdent : c'est le cas où l'on décide avant, et où l'on ne peut plus improviser le jour même. Régie face à la scène, diffusion avant et fond, et un déroulé écrit pour chaque passage.</p>
+      <div class="plan-wrap">
+        <img src="../assets/plan-gala.svg" alt="Plan d'implantation d'un gala : scène avec écran et retours, micro pupitre et micro mobile, cinq rangées de chaises, quatre points de diffusion, régie face à la scène" width="800" height="520" loading="lazy">
+      </div>
+    </figure>
   </div>
 
   <div class="note" style="margin-top:24px;">
-    <p><strong>Légende :</strong> les cercles numérotés sont les points de diffusion (enceintes). Les symboles micro sont les positions micro (fixe et mobile). La régie est le poste de contrôle. Le chemin de service est le couloir latéral pour le matériel et les prestataires. L'entrée des invités est séparée du flux technique.</p>
+    <p><strong>Comment lire ces plans.</strong> Les cercles numérotés sont les points de diffusion. Le symbole micro marque une position de prise de parole. Le rectangle « régie » est le poste de contrôle. Le couloir en pointillés est le flux technique et des prestataires, tenu à l'écart de l'entrée des invités.</p>
   </div>
 
-  <p class="lead" style="margin-top:24px;">Ce plan est aussi la base de la conversation avec vos prestataires : je vous l'envoie, vous le partagez avec le traiteur, le photographe, le planner. Tout le monde travaille sur le même document.</p>
+  <p class="lead" style="margin-top:24px;">Ces plans sont aussi la base de la conversation avec vos prestataires : je vous envoie le vôtre, vous le partagez avec le traiteur, le photographe, le planner. Tout le monde travaille sur le même document — et les désaccords se règlent avant la date, pas le jour même.</p>
 </section>
 
 <!-- ══════════ CE QUE CETTE PAGE NE DIT PAS ══════════ -->
