@@ -37,18 +37,18 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Laulogistic — Régie générale et coordination technique d'événements",
-  "serviceType": "Coordination technique d'événements et solution technique mobile : son, micros, lumière, déroulé, installation et assistance (Île-de-France)",
+  "serviceType": "Coordination technique d'événements et solution technique mobile : son, micros, lumière, déroulé, installation et assistance",
   "description": "Coordination technique de mariages, cérémonies, fêtes de famille, galas et événements d'entreprise : je réponds du son, de la lumière et du déroulé, du repérage au démontage. Le périmètre est écrit au devis, remis après la visite du lieu.",
   "provider": { "@id": "https://www.laulogistic.com/#organisation" },
   "areaServed": [
     { "@type": "AdministrativeArea", "name": "Île-de-France" },
-    { "@type": "Country", "name": "France" }
+    { "@type": "Country", "name": "France" },
+    { "@type": "Continent", "name": "Europe" }
   ],
   "offers": [
     { "@type": "Offer", "name": "Régie générale", "description": "Le jour J, votre son et votre lumière tenus par quelqu'un dont c'est le métier : réglages faits pour le lieu, prises de parole audibles, musiques au bon moment, jusqu'à la salle rendue. Sur devis." },
     { "@type": "Offer", "name": "Coordination technique du jour J", "description": "Quand la régie ne suffit pas : je prends le déroulé avec les autres prestataires, du montage à la clôture. Sur devis." },
-    { "@type": "Offer", "name": "Un prestataire qui travaille avec vous", "description": "Avant le devis : repérage du lieu, contraintes, horaires, jauge, plan de secours écrit, arbitrages pris avec vous. Sur devis." },
-    { "@type": "Offer", "name": "Formule sur mesure", "description": "Selon votre lieu, votre jauge et votre durée. Sur devis." }
+    { "@type": "Offer", "name": "Un prestataire qui travaille avec vous", "description": "Avant le devis : repérage du lieu, contraintes, horaires, jauge, plan de secours écrit, arbitrages pris avec vous. Sur devis." }
   ]
 }
 </script>
@@ -75,7 +75,8 @@
   },
   "areaServed": [
     { "@type": "AdministrativeArea", "name": "Île-de-France" },
-    { "@type": "Country", "name": "France" }
+    { "@type": "Country", "name": "France" },
+    { "@type": "Continent", "name": "Europe" }
   ],
   "knowsAbout": [
     "sonorisation de mariage",
@@ -920,6 +921,134 @@ html[data-saison="hiver"]     { --gold-rgb: 175 166 149; --gold-warm-rgb: 214 20
     (m === 11 || m < 2) ? 'hiver' : (m < 5) ? 'printemps' : (m < 8) ? 'ete' : 'automne');
 })();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Combien ça coûte ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucune grille de prix sur ce site, et c'est volontaire : un chiffre annoncé sans avoir vu la salle est un chiffre inventé. Trois niveaux servent à situer la demande — Régie générale, Coordination technique du jour J, Un prestataire qui travaille avec vous. Ensuite je viens voir, puis vous recevez un devis qui s'ouvre sur une page : ce qui est prévu, ce que ça change, le total. Le détail et les conditions suivent. Sans engagement, et sans relance de ma part."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sous quel délai j'ai ma réponse ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sous 24 h, directement de moi. On convient ensuite d'un passage — le devis arrive après la visite, pas avant. Pour une date proche, dites-le dès le message : l'urgence passe devant."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vous intervenez où ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basé à Fontenay-sous-Bois : je suis à moins d'une heure du 93, du 94 et de l'ouest du 77 — c'est le périmètre où je viens voir une salle avant de chiffrer. Le reste de l'Île-de-France sur date. Sur projet, j'interviens aussi partout en France et ponctuellement en Europe — j'ai tourné avec des productions pendant des années."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mon prestataire vient d'annuler",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est le scénario que je connais : matériel prêt, et je peux être là en quelques heures en Île-de-France, parfois le matin même. Écrivez-moi directement — ce genre de demande passe en priorité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le matériel est-il compris ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : le devis prévoit la base technique, l'installation, le câblage et l'assistance, ligne par ligne. Ce site ne publie aucune liste de matériel, et c'est volontaire : le parc dépend de la salle. Les trois plans de salle montrent des exemples d'implantation, pas un catalogue. Le matériel retenu sera celui que votre lieu, votre jauge et votre budget demandent — et il figure au devis avant que vous ne décidiez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mon budget est serré",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ce n'est pas un frein, c'est un point de départ. Je vous dis honnêtement ce qui est nécessaire et ce qui ne l'est pas : on part du strict nécessaire et on ajoute. Le but, c'est que la technique convienne à votre budget — pas l'inverse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mariage religieux, baptême : comment ça se passe ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je m'adapte au lieu de culte et à son acoustique, je respecte les consignes de la paroisse, l'autorisation de sonorisation et les horaires. Tenue correcte, câblage caché, matériel rangé, lieu rendu comme on me l'a confié. Puis on bascule sur la réception si vous le souhaitez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Enterrement, cérémonie funèbre",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un accompagnement sobre et digne : micro et diffusion pour les interventions, lecture d'éloges, projection d'un montage vidéo si vous en avez un, puis la musique selon le déroulé. Aucun câble dans le cortège, et le matériel se range avant la fin de la cérémonie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vous travaillez pour des salles et des lieux ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : installation, tests son et lumière sur votre parc, dépose après l'événement, et facturation directe à vos clients. Vous proposez un lieu premium avec une technique qui tient la promesse, sans gérer un technicien la nuit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je suis organisateur ou traiteur",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un interlocuteur unique, un rétroplanning technique clair à transmettre au couple et aux autres prestataires, et une coordination à l'heure au moment du montage. Le périmètre et les conditions se fixent une fois, puis valent pour chaque date — mentionnez-le dans la demande."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui gère le déroulé le jour J ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon l'accompagnement. Sur la Régie générale, je tiens votre poste pendant l'événement. Sur la Coordination technique du jour J, je suis sur place de l'installation à la clôture et je prends le déroulé avec les autres prestataires. Un prestataire qui travaille avec vous se joue avant la date : repérage, arbitrages, plan de secours — puis je tiens ce qui a été décidé. Dans les trois cas, si quelque chose ne va pas, ça ne vous parvient pas — c'est mon travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "J'ai vécu votre événement",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Transmettez-moi un mot et une photo : c'est publié sur Instagram @laulogistic et, avec votre accord, dans « Des mots d'invités » ici même. Les soirs passés sont la meilleure présentation de ce site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les lieux demandent des documents",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, c'est fréquent : câblage sécurisé, documents utiles et contraintes de sécurité selon le lieu. Si une attestation d'assurance est exigée, dites-le dès la demande : je vous réponds avant tout engagement. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Et si le plan change ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ça arrive tout le temps, et c'est prévu : je suis mobile et disponible. Vous me prévenez, j'adapte. Un besoin peut se régler simplement — c'est souvent comme ça que les événements se jouent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment obtenir un devis ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le formulaire ci-dessus est court : date, lieu, type d'événement, nombre de personnes. Je vous réponds personnellement sous 24 h avec une proposition adaptée. Ou écrivez-moi directement si c'est plus simple."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -1047,7 +1176,7 @@ html[data-saison="hiver"]     { --gold-rgb: 175 166 149; --gold-warm-rgb: 214 20
     <div class="step">
       <span class="step-n">03</span>
       <h3>Je viens voir</h3>
-      <p>Je passe sur place avant de chiffrer, pendant un office, une répétition ou une soirée — pas à vide. J'écoute la salle là où sont les gens, je regarde ce qui existe déjà et je vérifie ce qui tient encore. C'est ce qui sépare un devis juste d'un devis inventé.</p>
+      <p>Je passe sur place avant de chiffrer, pendant un office, une répétition ou une soirée — pas à vide. J'écoute la salle là où sont les gens, je regarde ce qui existe déjà et je vérifie ce qui tient encore. C'est ce qui sépare un devis juste d'un devis inventé. Je dessine votre salle avant de venir — <a href="materiel/" style="color:var(--gold-warm);">trois exemples de plans</a>.</p>
     </div>
     <div class="step">
       <span class="step-n">04</span>
@@ -1311,13 +1440,13 @@ html[data-saison="hiver"]     { --gold-rgb: 175 166 149; --gold-warm-rgb: 214 20
         <details class="faq-item"><summary>Sous quel délai j'ai ma réponse ?</summary><div class="faq-a"><strong>Sous 24 h</strong>, directement de moi. On convient ensuite d'un passage — le devis arrive après la visite, pas avant. Pour une date proche, dites-le dès le message : l'urgence passe devant.</div></details>
         <details class="faq-item"><summary>Vous intervenez où ?</summary><div class="faq-a">Basé à <strong>Fontenay-sous-Bois</strong> : je suis à moins d'une heure du <strong>93</strong>, du <strong>94</strong> et de l'ouest du <strong>77</strong> — c'est le périmètre où je viens voir une salle avant de chiffrer. Le reste de l'<strong>Île-de-France</strong> sur date. Sur projet, j'interviens aussi <strong>partout en France</strong> et ponctuellement <strong>en Europe</strong> — j'ai tourné avec des productions pendant des années.</div></details>
         <details class="faq-item"><summary>Mon prestataire vient d'annuler</summary><div class="faq-a">C'est le scénario que je connais : matériel prêt, et je peux être là <strong>en quelques heures</strong> en Île-de-France, parfois le matin même. Écrivez-moi directement — ce genre de demande passe en priorité.</div></details>
-        <details class="faq-item"><summary>Le matériel est-il compris ?</summary><div class="faq-a">Le devis prévoit une base technique et l'installation, le câblage et l'assistance. Les éléments affichés sur le site sont des <strong>exemples</strong> : je précise avec vous le matériel adapté à votre événement, votre lieu et votre budget dans le devis.</div></details>
+        <details class="faq-item"><summary>Le matériel est-il compris ?</summary><div class="faq-a">Oui : le devis prévoit la base technique, l'installation, le câblage et l'assistance, ligne par ligne. Ce site ne publie <strong>aucune liste de matériel</strong>, et c'est volontaire : le parc dépend de la salle. Les <a href="materiel/" style="color:var(--gold-warm);">trois plans de salle</a> montrent des exemples d'implantation, pas un catalogue. Le matériel retenu sera celui que votre lieu, votre jauge et votre budget demandent — et il figure au devis avant que vous ne décidiez.</div></details>
         <details class="faq-item"><summary>Mon budget est serré</summary><div class="faq-a">Ce n'est pas un frein, c'est un point de départ. Je vous dis honnêtement <strong>ce qui est nécessaire et ce qui ne l'est pas</strong> : on part du strict nécessaire et on ajoute. Le but, c'est que la technique convienne à votre budget — pas l'inverse.</div></details>
         <details class="faq-item"><summary>Mariage religieux, baptême : comment ça se passe ?</summary><div class="faq-a">Je m'adapte au lieu de culte et à son acoustique, je respecte les consignes de la paroisse, l'autorisation de sonorisation et les horaires. Tenue correcte, câblage caché, matériel rangé, <strong>lieu rendu comme on me l'a confié</strong>. Puis on bascule sur la réception si vous le souhaitez.</div></details>
         <details class="faq-item"><summary>Enterrement, cérémonie funèbre</summary><div class="faq-a">Un accompagnement sobre et digne : micro et diffusion pour les interventions, lecture d'éloges, projection d'un montage vidéo si vous en avez un, puis la musique selon le déroulé. Aucun câble dans le cortège, et le matériel se range avant la fin de la cérémonie.</div></details>
         <details class="faq-item"><summary>Vous travaillez pour des salles et des lieux ?</summary><div class="faq-a">Oui : <strong>installation, tests son et lumière sur votre parc, dépose après l'événement</strong>, et facturation directe à vos clients. Vous proposez un lieu premium avec une technique qui tient la promesse, sans gérer un technicien la nuit.</div></details>
         <details class="faq-item"><summary>Je suis organisateur ou traiteur</summary><div class="faq-a">Un <strong>interlocuteur unique</strong>, un rétroplanning technique clair à transmettre au couple et aux autres prestataires, et une coordination à l'heure au moment du montage. Le périmètre et les conditions se fixent une fois, puis valent pour chaque date — mentionnez-le dans la demande.</div></details>
-        <details class="faq-item"><summary>Qui gère le déroulé le jour J ?</summary><div class="faq-a">Selon l'accompagnement : une <strong>assistance technique</strong> sur le pack Sonorisation, ou une <strong>présence complète</strong> de l'installation à la clôture sur les accompagnements Jour J et Coordination. Dans les deux cas, si quelque chose ne va pas, ça ne vous parvient pas — c'est mon travail.</div></details>
+        <details class="faq-item"><summary>Qui gère le déroulé le jour J ?</summary><div class="faq-a">Selon l'accompagnement. Sur la <strong>Régie générale</strong>, je tiens votre poste pendant l'événement. Sur la <strong>Coordination technique du jour J</strong>, je suis sur place de l'installation à la clôture et je prends le déroulé avec les autres prestataires. <strong>Un prestataire qui travaille avec vous</strong> se joue avant la date : repérage, arbitrages, plan de secours — puis je tiens ce qui a été décidé. Dans les trois cas, si quelque chose ne va pas, ça ne vous parvient pas — c'est mon travail.</div></details>
         <details class="faq-item"><summary>J'ai vécu votre événement</summary><div class="faq-a">Transmettez-moi un mot et une photo : c'est publié sur <strong>Instagram @laulogistic</strong> et, avec votre accord, dans « Des mots d'invités » ici même. Les soirs passés sont la meilleure présentation de ce site.</div></details>
         <details class="faq-item"><summary>Les lieux demandent des documents</summary><div class="faq-a">Oui, c'est fréquent : câblage sécurisé, documents utiles et contraintes de sécurité selon le lieu. Si une attestation d'assurance est exigée, dites-le dès la demande : je vous réponds avant tout engagement. Envoyez-moi les contraintes de la salle, je vous dirai simplement ce qui est nécessaire.</div></details>
         <details class="faq-item"><summary>Et si le plan change ?</summary><div class="faq-a">Ça arrive tout le temps, et c'est prévu : je suis <strong>mobile et disponible</strong>. Vous me prévenez, j'adapte. Un besoin peut se régler simplement — c'est souvent comme ça que les événements se jouent.</div></details>
@@ -1491,6 +1620,7 @@ html[data-saison="hiver"]     { --gold-rgb: 175 166 149; --gold-warm-rgb: 214 20
     <a href="#evenements">Vos événements</a>
     <a href="#packs">Les accompagnements</a>
     <a href="#faq">Questions</a>
+    <a href="materiel/">Les plans de salle</a>
     <a href="professionnels/">Professionnels</a>
     <a href="mentions-legales.html">Mentions légales</a>
     <a href="conditions-generales.html">Conditions générales</a>

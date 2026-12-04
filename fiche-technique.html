@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>La technique de votre événement — fiche à joindre au devis</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  @page { size: A4; margin: 0; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0C1428;
+    --gold: #B9A06C;
+    --ink: #1A2130;
+    --dim: #5C6472;
+    --line: #D9D4CA;
+    --cream: #F7F4EE;
+  }
+
+  html { font-size: 10px; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: #E8E5DE;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: #fff;
+    padding: 0 0 10mm;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── bandeau ── */
+  .band {
+    background: var(--navy);
+    color: #fff;
+    padding: 9mm 14mm 8mm;
+    position: relative;
+  }
+  .band::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), rgba(185,160,108,.15));
+  }
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px; font-weight: 600; letter-spacing: .26em;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 7mm;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px; font-weight: 600; line-height: 1.15;
+    margin-bottom: 2.5mm;
+    max-width: 150mm;
+  }
+  .lede { font-size: 10px; color: rgba(255,255,255,.74); max-width: 152mm; }
+
+  /* ── corps ── */
+  .body { padding: 8mm 14mm 0; }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px; font-weight: 600; color: var(--navy);
+    letter-spacing: .01em;
+    margin-bottom: 2.5mm;
+  }
+  h2 + .sub { font-size: 8.6px; color: var(--dim); margin-bottom: 3mm; }
+  section + section { margin-top: 6.5mm; }
+
+  /* tableau du déroulé */
+  table { width: 100%; border-collapse: collapse; font-size: 8.7px; }
+  thead th {
+    text-align: left; font-weight: 600; font-size: 7.4px;
+    letter-spacing: .1em; text-transform: uppercase; color: var(--dim);
+    padding: 0 3mm 1.6mm 0; border-bottom: 1px solid var(--line);
+  }
+  tbody td {
+    padding: 1.9mm 3mm 1.9mm 0;
+    border-bottom: 1px solid #EFECE5;
+    vertical-align: top;
+  }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.when { width: 24mm; font-weight: 600; color: var(--navy); white-space: nowrap; }
+  td.who { width: 34mm; color: var(--dim); }
+
+  /* trois colonnes */
+  .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; }
+  .col h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px; font-weight: 600; color: var(--navy);
+    padding-bottom: 1.2mm; margin-bottom: 1.8mm;
+    border-bottom: 1px solid var(--gold);
+  }
+  .col ul { list-style: none; font-size: 8.5px; }
+  .col li { padding-left: 3mm; position: relative; margin-bottom: 1.1mm; }
+  .col li::before {
+    content: ""; position: absolute; left: 0; top: 1.5mm;
+    width: 1.5mm; height: 1.5mm; background: var(--gold);
+  }
+
+  /* deux colonnes */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }
+  .two ul { list-style: none; font-size: 8.5px; }
+  .two li { padding-left: 3.4mm; position: relative; margin-bottom: 1.2mm; }
+  .two li::before {
+    content: "—"; position: absolute; left: 0; color: var(--gold);
+  }
+  .two .no li::before { content: "×"; }
+
+  /* questions */
+  .qa { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; }
+  .qa p { font-size: 8.5px; }
+  .qa strong { display: block; color: var(--navy); font-size: 8.8px; margin-bottom: .8mm; }
+
+  /* pied */
+  .foot {
+    margin-top: auto;
+    padding: 4mm 14mm 0;
+  }
+  .foot .rule { height: 1px; background: var(--line); margin-bottom: 2.6mm; }
+  .foot .row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 6mm; font-size: 7.6px; color: var(--dim);
+  }
+  .foot .sig {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 10px; color: var(--navy); letter-spacing: .04em;
+  }
+
+  @media screen and (max-width: 800px) {
+    .page { width: 100%; min-height: 0; }
+    .band, .body, .foot { padding-left: 22px; padding-right: 22px; }
+    .three, .two, .qa { grid-template-columns: 1fr; gap: 4mm; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page { width: 210mm; min-height: 297mm; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="band">
+    <div class="brand">Laulogistic — régie technique</div>
+    <h1>La technique de votre événement : ce qui est prévu, qui le fait, et quand.</h1>
+    <p class="lede">Une page pour que votre client sache exactement ce qu'il achète quand il vous demande « et le son, c'est vous ? ». Elle se joint au devis sans le modifier : aucun montant n'y figure, le devis technique est établi après la visite du lieu.</p>
+  </header>
+
+  <div class="body">
+
+    <section>
+      <h2>Le déroulé, du premier appel au démontage</h2>
+      <table>
+        <thead>
+          <tr><th>Quand</th><th>Ce qui se passe</th><th>Qui s'en occupe</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="when">J−30 à J−15</td>
+            <td>Visite du lieu : écoute de la salle, contraintes de voisinage et d'horaires, accès, implantation de la régie.</td>
+            <td class="who">Moi, avec vous</td>
+          </tr>
+          <tr>
+            <td class="when">J−15</td>
+            <td>Devis d'une page, périmètre écrit : ce qui est inclus, ce qui ne l'est pas, les heures de présence.</td>
+            <td class="who">Moi</td>
+          </tr>
+          <tr>
+            <td class="when">J−7</td>
+            <td>Liste technique réciproque : ce que le lieu fournit, ce que j'apporte. Horaire des prises de parole arrêté.</td>
+            <td class="who">Moi, avec le lieu</td>
+          </tr>
+          <tr>
+            <td class="when">J−1 ou matin J</td>
+            <td>Livraison, montage, essais à vide dans la salle, avant l'arrivée des invités.</td>
+            <td class="who">Moi</td>
+          </tr>
+          <tr>
+            <td class="when">H−2</td>
+            <td>Balance avec les intervenants : officiant, DJ ou groupe, prises de parole, annonces du service.</td>
+            <td class="who">Moi, avec eux</td>
+          </tr>
+          <tr>
+            <td class="when">Pendant</td>
+            <td>Régie tenue : micros, musiques, lumière, changements de dernière minute. Quelqu'un reste au pupitre jusqu'à la fin.</td>
+            <td class="who">Moi</td>
+          </tr>
+          <tr>
+            <td class="when">Fin</td>
+            <td>Démontage dans l'horaire annoncé, salle rendue telle qu'elle a été prise.</td>
+            <td class="who">Moi, avec vous</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Ce que ça couvre</h2>
+      <div class="three">
+        <div class="col">
+          <h3>Son</h3>
+          <ul>
+            <li>Couverture homogène de la salle, du premier au dernier rang, à la jauge réelle.</li>
+            <li>Micros sans fil pour la cérémonie, les discours et la scène, avec un rechange appairé.</li>
+            <li>Musique du cocktail au dîner, puis la soirée, sur le support que vous voulez.</li>
+            <li>Niveau tenu à l'extérieur selon ce que le lieu autorise, et vérifié sur place.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Lumière</h3>
+          <ul>
+            <li>Éclairage de la scène et de la table d'honneur, réglé pour la photo et la vidéo.</li>
+            <li>Deux ou trois ambiances : accueil, repas, soirée.</li>
+            <li>Éclairage de travail pour que le service circule sans porter de projecteurs.</li>
+            <li>Extinction progressive en fin de soirée, sans coupure brutale.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Régie</h3>
+          <ul>
+            <li>Le pupitre et la personne qui le tient, pas seulement le matériel livré.</li>
+            <li>Le déroulé minute par minute, tenu avec vous et les autres prestataires.</li>
+            <li>Un seul interlocuteur le jour J pour le lieu, le traiteur et les familles.</li>
+            <li>Les arbitrages de dernière minute, pris sans interrompre la salle.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2>Ce que le lieu fournit</h2>
+        <ul>
+          <li>Une alimentation électrique dédiée, dont la puissance est indiquée au devis.</li>
+          <li>Un accès véhicule à l'heure de montage, et un stationnement pendant le démontage.</li>
+          <li>Deux mètres carrés pour la régie, avec vue sur la salle.</li>
+          <li>Le plan de la salle et l'horaire des prises de parole.</li>
+          <li>Une personne joignable le jour J : responsable de salle ou régisseur du lieu.</li>
+          <li>Les règles maison : heure de fin, niveau sonore, accès à telle ou telle zone.</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h2>Ce que je ne prends pas en charge</h2>
+        <ul>
+          <li>La sécurité, l'accueil du public et la sécurité incendie : elles restent celles du lieu.</li>
+          <li>L'installation électrique générale, le tableau et les disjoncteurs.</li>
+          <li>Les structures, podiums, praticables et accrochages : prestataire structure.</li>
+          <li>La sono de la piste quand un DJ est déjà engagé, sauf si elle m'est confiée par écrit.</li>
+          <li>Le service, la cuisine et le nettoyage.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Trois questions que vos clients posent</h2>
+      <div class="qa">
+        <p><strong>« On s'entendra au fond de la salle ? »</strong>Le réglage se fait dans la salle, à vide, avant l'arrivée des invités — jamais au moment du discours.</p>
+        <p><strong>« Et si un micro lâche ? »</strong>Un micro de rechange est appairé et testé avant l'ouverture. Je suis au pupitre, pas au fond de la salle.</p>
+        <p><strong>« Qui gère si le maire a du retard ? »</strong>Je tiens l'horaire avec vous et je décale les annonces : personne n'a à courir entre les tables.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="foot">
+    <div class="rule"></div>
+    <div class="row">
+      <span class="sig">Laulogistic — Laurent Moïse</span>
+      <span>Régie technique et coordination d'événements · Fontenay-sous-Bois (94) · laulogistic.com</span>
+      <span>SIRET 525 273 330 00031</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

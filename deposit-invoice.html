@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Facture d'acompte — Mariage José & Michael — Laulogistic</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  @page { size: A4; margin: 0; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0C1428;
+    --gold: #B9A06C;
+    --ink: #1A2130;
+    --dim: #5C6472;
+    --line: #D9D4CA;
+    --cream: #F7F4EE;
+    --warn: #7A3B2E;
+  }
+
+  html { font-size: 10.5px; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: #E8E5DE;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    background: #fff;
+    padding: 0 0 10mm;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .page + .page { margin-top: 0; }
+
+  .band {
+    background: var(--navy);
+    color: #fff;
+    padding: 9mm 14mm 8mm;
+    position: relative;
+  }
+  .band::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), rgba(185,160,108,.15));
+  }
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11px; font-weight: 600; letter-spacing: .26em;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 4mm;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 600; line-height: 1.15;
+    margin-bottom: 1.5mm;
+  }
+  .lede { font-size: 9.5px; color: rgba(255,255,255,.74); }
+
+  .body { padding: 8mm 14mm 0; }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px; font-weight: 600; color: var(--navy);
+    margin: 6mm 0 2mm;
+    padding-bottom: 1.5mm;
+    border-bottom: 1px solid var(--gold);
+  }
+  h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px; font-weight: 600; color: var(--navy);
+    margin: 4mm 0 1.5mm;
+  }
+  p { margin-bottom: 2.5mm; font-size: 9.5px; }
+  strong { color: var(--navy); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 9px; margin-bottom: 3mm; }
+  th, td { padding: 2mm 2.5mm; vertical-align: top; border-bottom: 1px solid #EFECE5; }
+  th {
+    text-align: left; font-weight: 600; font-size: 7.6px;
+    letter-spacing: .1em; text-transform: uppercase; color: #fff;
+    background: var(--navy);
+  }
+  td.label { width: 34mm; font-weight: 600; color: var(--navy); }
+  tr.total td { font-weight: 700; border-top: 1px solid var(--gold); border-bottom: 0; }
+  tr.due td { background: var(--cream); font-weight: 700; }
+
+  ul { list-style: none; font-size: 9px; }
+  ul li { padding-left: 3.5mm; position: relative; margin-bottom: 1.2mm; }
+  ul li::before { content: "—"; position: absolute; left: 0; color: var(--gold); }
+
+  .callout {
+    border-left: 2px solid var(--gold);
+    background: var(--cream);
+    padding: 2.5mm 3.5mm;
+    font-size: 9px;
+    margin: 3mm 0;
+  }
+  .callout.important { border-left-color: var(--navy); background: #F0EEE9; }
+  .callout.warning { border-left-color: var(--warn); background: #F7EFEA; color: var(--warn); }
+  .callout strong { color: inherit; }
+
+  .foot {
+    margin-top: auto;
+    padding: 4mm 14mm 0;
+  }
+  .foot .rule { height: 1px; background: var(--line); margin-bottom: 2.5mm; }
+  .foot .row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 4mm; font-size: 7.6px; color: var(--dim);
+  }
+  .foot .sig {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 10px; color: var(--navy); letter-spacing: .04em;
+  }
+
+  .pagebreak { page-break-after: always; }
+
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; }
+  }
+  @media screen and (max-width: 800px) {
+    .page { width: 100%; min-height: 0; margin: 0 0 8mm; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== FACTURE FR ===================== -->
+<div class="page">
+  <header class="band">
+    <div class="brand">Laulogistic — facture d'acompte</div>
+    <h1>Facture d'acompte</h1>
+    <p class="lede">Facture n° 2026-11-JM-FA-01 · émise à réception du devis signé · Mariage de José & Michael · Château du Fey, Villecien (Yonne) · 3 au 5 septembre 2027.</p>
+  </header>
+
+  <div class="body">
+    <table>
+      <thead><tr><th>Émetteur</th><th>Client</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Laulogistic — Laurent Moïse<br>27 rue de la Fontaine du Vaisseau<br>94120 Fontenay-sous-Bois<br>SIRET : 525 273 330 00031<br>contact@laulogistic.com · www.laulogistic.com</td>
+          <td>José & Michael<br>Château du Fey — Villecien (Yonne)<br>Mariage du vendredi 3 au dimanche 5 septembre 2027</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Référence : <strong>devis n° 2026-11-JM-01</strong>, accepté le <strong>[date d'acceptation]</strong>.</p>
+
+    <table>
+      <thead><tr><th>Désignation</th><th>Montant</th></tr></thead>
+      <tbody>
+        <tr><td>Prestation technique événementielle — sonorisation et éclairage d'ambiance, du vendredi 3 au dimanche 5 septembre 2027, Château du Fey (Villecien, Yonne), selon devis n° 2026-11-JM-01</td><td>3 880,00 €</td></tr>
+        <tr class="total"><td>Total de la prestation</td><td>3 880,00 €</td></tr>
+        <tr class="due"><td>Acompte de 50 % dû à la commande</td><td>1 940,00 €</td></tr>
+        <tr><td>Solde restant dû, au plus tard 48 heures avant la prestation</td><td>1 940,00 €</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout important">
+      <strong>Montant à régler : 1 940,00 €.</strong><br>
+      TVA non applicable — article 293 B du CGI.
+    </div>
+
+    <p><strong>Règlement.</strong> Par virement bancaire, à réception de la facture, en rappelant la référence <strong>2026-11-JM-FA-01</strong> dans le libellé du virement.</p>
+
+    <h3>Coordonnées bancaires</h3>
+    <ul>
+      <li><strong>Titulaire du compte</strong> : Laulogistic — 27 rue de la Fontaine du Vaisseau, 94120 Fontenay-sous-Bois</li>
+      <li><strong>IBAN</strong> : FR76 1732 8844 0061 8750 6162 289</li>
+      <li><strong>BIC / SWIFT</strong> : SWNBFR22</li>
+      <li><strong>Domiciliation</strong> : SWAN SAS — 95 avenue du Président Wilson, 93100 Montreuil</li>
+    </ul>
+
+    <p><strong>Conditions de règlement.</strong> Pénalités de retard : taux directeur de la Banque centrale européenne majoré de 10 points. Indemnité forfaitaire pour frais de recouvrement : 40,00 € (article 5 des conditions générales du devis).</p>
+
+    <p><strong>Mention d'acompte.</strong> « Acompte — devis n° 2026-11-JM-01 accepté le [date d'acceptation]. » Cet acompte est un acompte au sens contractuel et non des arrhes (article 3 des conditions générales).</p>
+
+    <div class="callout warning">
+      <strong>À compléter avant envoi.</strong> Deux champs restent à renseigner : la date d'émission et la date d'acceptation du devis. Aucun ne doit rester en blanc sur une facture remise au client. Les coordonnées bancaires, elles, sont en place.
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="rule"></div>
+    <div class="row">
+      <span class="sig">Laulogistic — Laurent Moïse</span>
+      <span>27 rue de la Fontaine du Vaisseau · 94120 Fontenay-sous-Bois · SIRET 525 273 330 00031</span>
+      <span>contact@laulogistic.com · www.laulogistic.com</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ===================== DEPOSIT INVOICE EN ===================== -->
+<div class="page">
+  <header class="band">
+    <div class="brand">Laulogistic — deposit invoice</div>
+    <h1>Deposit invoice</h1>
+    <p class="lede">Deposit invoice no. 2026-11-JM-FA-01 · issued upon receipt of the signed quote, on [issue date] · Wedding of José & Michael · Château du Fey, Villecien (Yonne, France) · 3 to 5 September 2027.</p>
+  </header>
+
+  <div class="body">
+    <table>
+      <thead><tr><th>Issuer</th><th>Client</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Laulogistic — Laurent Moïse<br>27 rue de la Fontaine du Vaisseau<br>94120 Fontenay-sous-Bois, France<br>SIRET (company ID): 525 273 330 00031<br>contact@laulogistic.com · www.laulogistic.com</td>
+          <td>José & Michael<br>Château du Fey — Villecien, Yonne, France<br>Wedding, Friday 3 to Sunday 5 September 2027</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Reference: <strong>quote no. 2026-11-JM-01</strong>, accepted on <strong>[acceptance date]</strong>.</p>
+
+    <table>
+      <thead><tr><th>Description</th><th>Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Event technical services — sound reinforcement and ambient lighting, Friday 3 to Sunday 5 September 2027, Château du Fey (Villecien, Yonne), per quote no. 2026-11-JM-01</td><td>€3,880.00</td></tr>
+        <tr class="total"><td>Total for the service</td><td>€3,880.00</td></tr>
+        <tr class="due"><td>50 % deposit due on booking</td><td>€1,940.00</td></tr>
+        <tr><td>Balance due, no later than 48 hours before the event</td><td>€1,940.00</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout important">
+      <strong>Amount due now: €1,940.00.</strong><br>
+      VAT not applicable — article 293 B of the French General Tax Code (CGI).
+    </div>
+
+    <p><strong>Payment.</strong> By bank transfer, upon receipt of this invoice, quoting reference <strong>2026-11-JM-FA-01</strong>.</p>
+
+    <h3>Bank details</h3>
+    <ul>
+      <li><strong>Account holder</strong> : Laulogistic — 27 rue de la Fontaine du Vaisseau, 94120 Fontenay-sous-Bois, France</li>
+      <li><strong>IBAN</strong> : FR76 1732 8844 0061 8750 6162 289</li>
+      <li><strong>BIC / SWIFT</strong> : SWNBFR22</li>
+      <li><strong>Bank</strong> : SWAN SAS — 95 avenue du Président Wilson, 93100 Montreuil, France</li>
+    </ul>
+
+    <p><strong>Payment terms.</strong> Late payment interest: the European Central Bank refinancing rate plus 10 percentage points. Flat recovery fee: €40.00 (article 5 of the general conditions of the quote).</p>
+
+    <p><strong>Deposit clause.</strong> “Deposit — quote no. 2026-11-JM-01 accepted on [acceptance date].” This deposit is a contractual deposit (*acompte*) and not a cancellation deposit (*arrhes*) under French law (article 3 of the general conditions).</p>
+
+    <div class="callout warning">
+      <strong>To be completed before sending.</strong> Two fields remain to be filled in: the issue date and the acceptance date of the quote. Neither may be left blank on an invoice given to the client. The bank details are in place.
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="rule"></div>
+    <div class="row">
+      <span class="sig">Laulogistic — Laurent Moïse</span>
+      <span>27 rue de la Fontaine du Vaisseau · 94120 Fontenay-sous-Bois, France · SIRET 525 273 330 00031</span>
+      <span>contact@laulogistic.com · www.laulogistic.com</span>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
